@@ -223,3 +223,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+img_pretrained_RQ4/export/images
+img_pretrained_RQ4/export/images_split

@@ -1,31 +1,31 @@
 short_id,depicted,visual_tags,likely_reason,label_questionable,note
-307M_0_00,Yellow SUBJECT TO FLOODING road sign with NBC7 logo,text_overlay;logo_ad;other,borderline_confidence,no,Hazard sign unrelated to the fire and 307M sits close to threshold at 0.41
-307M_0_01,Man at outdoor tent and trailer cooking setup,people;vehicle,ambiguous_case,yes,Could be a food relief site which CrisisMMD might count as informative
-307M_0_02,Man standing in a scorched smoky vineyard,people;damage;fire,scene_context,no,Clear burned property plus affected person and only 307M was confident at 0.90
-307M_0_03,Vineyard sign saying love is thicker than smoke,text_overlay;other,borderline_confidence,no,307M is right by a hair at 0.479 while the others read the smoky outdoor scene as informative
-307M_0_04,Line chart of US wildfire suppression costs 1985 to 2015,infographic_map;text_overlay;fire,label_noise,yes,Long term statistics with no actionable content for responders yet labeled informative
-307M_0_05,Mountain silhouette against orange fire glow at night,fire,borderline_confidence,no,307M barely clears threshold at 0.537 while the others are near zero
-307M_0_06,Webpage offering free housing for Northern California wildfire evacuees,screenshot;infographic_map;text_overlay,text_dependent,no,Shelter resource is only legible through the page text
-307M_0_07,Orange helicopter dropping water through heavy smoke,fire;vehicle,scene_context,no,Active firefighting scene that 307M recognized with confidence
-307M_0_08,Man pointing at wind and particulate map on screen,people;infographic_map;text_overlay,borderline_confidence,no,Posed photo of smoke data and 307M is only at 0.553
-307M_0_09,Trendolizer screenshot of LA Times fire weather headline,screenshot;text_overlay;logo_ad;low_quality,borderline_confidence,yes,Blurred aggregator card with no visual crisis content and 307M at 0.52
-307M_0_10,Air tanker dropping red retardant over forested ridge,vehicle;other,scene_context,no,Response activity with no visible flames which the other models missed
-307M_0_11,Burned hillside directly above intact suburban homes,damage,scene_context,no,Burn scar meeting a neighborhood requires reading the layout of the whole scene
-307M_0_12,Hazy sky with dim red sun over residential street,other,scene_context,no,Smoke haze with no damage and 632M was confidently wrong at 0.911
-307M_0_13,Man pointing at wind and particulate map on screen,people;infographic_map;text_overlay,borderline_confidence,no,Repeat of 307M_0_08 with identical predictions
-307M_0_14,Man at outdoor tent and trailer cooking setup,people;vehicle,ambiguous_case,yes,Repeat of 307M_0_01 with identical predictions
-307M_0_15,Flames on hillside right behind a large house,fire,scene_context,no,Fire threatening a structure and the other two sat below 0.5
-307M_0_16,Mountain silhouette against orange fire glow at night,fire,borderline_confidence,no,Repeat of 307M_0_05 with identical predictions
-307M_0_17,Woman covering face in front of burned debris and car,people;damage,scene_context,no,Strong informative image yet the others scored it near zero
-307M_0_18,Vineyard sign saying love is thicker than smoke,text_overlay;other,borderline_confidence,no,Repeat of 307M_0_03 with identical predictions
-307M_0_19,Mountain silhouette against orange fire glow at night,fire,borderline_confidence,no,Repeat of 307M_0_05 with identical predictions
-307M_0_20,Man at outdoor tent and trailer cooking setup,people;vehicle,ambiguous_case,yes,Visually the same as 307M_0_01 under a different tweet ID with near identical probs
-307M_0_21,Trendolizer screenshot of LA Times fire weather headline,screenshot;text_overlay;logo_ad;low_quality,borderline_confidence,yes,Repeat of 307M_0_09 with identical predictions
-307M_0_22,Small bird on branch against orange fire background,animal;fire;text_overlay,label_noise,yes,Artistic wildlife shot labeled informative and 86M put it at 0.02
-307M_0_23,Person in yellow gear by US flag amid burned trees,collage;people;damage,scene_context,no,Tripled frame showing a burned area with a possible responder
-307M_0_24,Hillside fire at night above a lit city,fire,scene_context,no,Fire near a populated area that 307M scored at 0.815
-307M_0_25,Two dogs tugging a stick in a backyard,animal,unclear,no,Clearly not informative yet the other two leaned informative for no obvious reason
-307M_0_26,Satellite view of a burned residential neighborhood,aerial;damage,fine_detail,no,Burned houses are small gray footprints and only 307M caught them at 0.94
-307M_0_27,Smoke plume and flames behind ridge over vineyard at night,fire,scene_context,no,Active fire scene with 307M moderately confident
-307M_0_28,Structure fire at night with KABC TV watermark,fire;low_quality;logo_ad,scene_context,no,Dark grainy frame of a burning building that 86M scored at 0.079
-307M_0_29,Vineyard sign saying love is thicker than smoke,text_overlay;other,borderline_confidence,no,Repeat of 307M_0_03 with identical predictions
+307M_0_00,Satellite view of residential grid with many burned-out lots,aerial;damage,fine_detail,no,Damage shows only as gray lot texture and 307M is very confident (0.94) while the others stay under 0.2
+307M_0_01,Mountain silhouette with orange fire glow and Sharjah24 logo,fire;logo_ad,scene_context,no,Same photo as 307M_0_03 but not marked is_repeat and 632M gives it almost zero (0.004)
+307M_0_02,Vehicle interior driving toward a wall of flames,fire;vehicle,borderline_confidence,no,Clearly informative scene but 307M only gets it at 0.526 so the win is fragile
+307M_0_03,Mountain silhouette at night with fire glow behind ridge,fire,borderline_confidence,no,307M sits at 0.537 while 632M is near zero (0.005) on this dark silhouette scene
+307M_0_04,Shelter housing webpage with map and Find shelter button,screenshot;infographic_map;text_overlay,text_dependent,no,Value comes from the text and 86M (0.457) and 632M (0.366) were also fairly close
+307M_0_05,Night hillside fire above lit city,fire,scene_context,no,Fire next to a populated area and 632M was near threshold (0.442)
+307M_0_06,Triptych of flag and person in gear in burned lot,collage;people;damage,scene_context,no,Collage layout may throw off the other models but 307M is confident (0.855)
+307M_0_07,Newspaper front page with cadaver dog search photo,text_overlay;rescue;animal;damage;people,borderline_confidence,no,Strong humanitarian content but 307M only gets 0.518 probably because the newspaper framing dilutes the signal
+307M_0_08,Trendolizer screenshot of LA Times fire weather headline,screenshot;text_overlay,borderline_confidence,yes,Headline about weather easing with no visual crisis content and 307M at 0.52
+307M_0_09,Smoke plume seen from airplane window,aerial;fire,scene_context,no,Shows how big the fire is from above and 632M is very low (0.02)
+307M_0_10,Line chart of federal wildfire suppression costs 1985 to 2015,infographic_map;text_overlay,label_noise,yes,Long-term policy chart with nothing actionable for this event so not_informative seems defensible
+307M_0_11,Building burning at night with TV station credit,fire;damage;logo_ad,scene_context,no,Structure fire and 632M was close (0.46)
+307M_0_12,Forest at night with intense orange fire glow,fire,scene_context,no,Active fire but no people or structures and 307M is moderately confident (0.715)
+307M_0_13,Smoke rising over dense conifer forest,fire,fine_detail,no,Smoke is diffuse and low contrast and 632M is near zero (0.003)
+307M_0_14,Smoke over mountain ridge with communication towers,fire,borderline_confidence,no,Faint smoke near infrastructure and 307M only gets 0.506
+307M_0_15,Selfie of man in firefighter helmet inside news graphic,selfie;people;logo_ad;text_overlay,borderline_confidence,yes,Personal photo with little situational detail and 307M at 0.531
+307M_0_16,Hillside flames behind large house and vineyard,fire,scene_context,no,Fire threatening a structure and 86M was close (0.473)
+307M_0_17,Building engulfed in flames and collapsing,fire;damage,scene_context,no,Clear structural damage yet 86M (0.28) and 632M (0.358) still say not_informative
+307M_0_18,Bird on bare branches with fire in background,animal;fire;close_up,label_noise,yes,Aesthetic wire photo with the bird as subject and nothing actionable
+307M_0_19,Orange night glow behind silhouetted treeline,fire;low_quality,ambiguous_case,yes,No visible flames or location so informative is a stretch
+307M_0_20,Night ridge fire with town lights below,fire,scene_context,no,Fire close to a populated area and 307M is moderately confident (0.692)
+307M_0_21,Man beside screen showing wind and particulate map,people;infographic_map,ambiguous_case,yes,Air quality forecasting context with a posed person and 307M at 0.553
+307M_0_22,Man standing in burned vineyard under smoky sky,people;damage,scene_context,no,Affected person plus farm damage and 86M was close (0.456)
+307M_0_23,Air tanker dropping red retardant near power lines,vehicle;aerial,scene_context,no,Aerial response near infrastructure with no visible flames
+307M_0_24,Firefighter crew walking trail with hand tools,people;crowd;rescue,scene_context,no,Most confident 307M call (0.97) on a plainly informative scene
+307M_0_25,Helicopter dropping water over smoky forest,vehicle;fire;aerial,scene_context,no,Aerial firefighting and 86M was close (0.444)
+307M_0_26,Woman crying in front of burned debris and car,people;damage;vehicle,scene_context,no,Affected person with property destruction and the other two are low
+307M_0_27,Flame lines on hillside seen through gray smoke,fire;low_quality,borderline_confidence,no,Active fire front but hazy and 307M only reaches 0.545
+307M_0_28,Small low-res firefighter walking through smoke,people;fire;low_quality,borderline_confidence,no,Tiny image with little detail and 307M at 0.548
+307M_0_29,Night fire plume on mountain under stars,fire,scene_context,no,Remote fire scene and 307M is moderately confident (0.656)
