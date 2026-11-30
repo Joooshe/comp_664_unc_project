@@ -1,0 +1,7 @@
+modality,group,n_posts,n_unique_for_sampling,n_sampled,n_informative,n_not_informative
+image,fixed_by_pretraining,126,126,30,96,30
+image,hurt_by_pretraining,19,19,19,18,1
+image,both_fail,65,65,30,49,16
+text,fixed_by_pretraining,137,129,30,129,8
+text,hurt_by_pretraining,21,21,21,3,18
+text,both_fail,50,48,30,9,41
