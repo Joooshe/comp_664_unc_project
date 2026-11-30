@@ -1,0 +1,6 @@
+,only_this_size_correct,informative,not_informative
+86M,56,37,19
+307M,32,18,14
+632M,40,35,5
+all_sizes_correct,545,423,122
+no_size_correct,419,344,75
