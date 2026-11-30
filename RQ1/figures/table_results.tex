@@ -1,0 +1,22 @@
+\begin{tabular}{lllrrcc}
+\toprule
+Modality & Training & Params & Accuracy & Macro F1 & Acc. 95% CI & F1 95% CI \\
+\midrule
+Text & pretrained & 86M & 0.834 & 0.716 & [0.812, 0.854] & [0.683, 0.749] \\
+Text & pretrained & 304M & 0.818 & 0.709 & [0.796, 0.839] & [0.676, 0.741] \\
+Text & pretrained & 710M & 0.826 & 0.737 & [0.803, 0.847] & [0.706, 0.766] \\
+Text & from scratch & 86M & 0.643 & 0.583 & [0.618, 0.669] & [0.553, 0.611] \\
+Text & from scratch & 304M & 0.625 & 0.560 & [0.598, 0.650] & [0.529, 0.586] \\
+Text & from scratch & 710M & 0.539 & 0.514 & [0.512, 0.567] & [0.487, 0.542] \\
+Image & pretrained & 86M & 0.731 & 0.687 & [0.704, 0.755] & [0.659, 0.715] \\
+Image & pretrained & 307M & 0.706 & 0.666 & [0.681, 0.732] & [0.639, 0.694] \\
+Image & pretrained & 632M & 0.753 & 0.710 & [0.729, 0.777] & [0.683, 0.736] \\
+Image & from scratch & 86M & 0.562 & 0.526 & [0.535, 0.591] & [0.498, 0.554] \\
+Image & from scratch & 307M & 0.542 & 0.509 & [0.514, 0.572] & [0.482, 0.538] \\
+Image & from scratch & 632M & 0.543 & 0.495 & [0.515, 0.572] & [0.468, 0.526] \\
+Multimodal & late fusion & 174M & 0.837 & 0.778 & [0.817, 0.857] & [0.752, 0.803] \\
+Multimodal & late fusion & 613M & \textbf{0.860} & \textbf{0.804} & [0.839, 0.879] & [0.777, 0.829] \\
+Multimodal & late fusion & 1323M & 0.848 & 0.790 & [0.828, 0.865] & [0.762, 0.815] \\
+Multimodal & joint & 700M & 0.802 & 0.765 & [0.782, 0.823] & [0.738, 0.789] \\
+\bottomrule
+\end{tabular}
