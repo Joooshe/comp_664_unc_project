@@ -1,0 +1,31 @@
+short_id,depicted,visual_tags,likely_reason,label_questionable,note
+632M_0_00,Firefighter crew hiking up dry grassy slope,people;fire,scene_context,no,632M links crews in wildland gear to fire response even though no flames are visible (0.869 vs 0.48 for 307M)
+632M_0_01,Close-up of burning wood like a campfire,fire;close_up,label_noise,yes,Generic flames with no disaster context and 632M only barely crosses threshold at 0.587
+632M_0_02,Satellite view of smoke plume off California coast,aerial;infographic_map,ambiguous_case,yes,Smoke-spread imagery is arguably useful so the not_informative label is debatable even though 632M matches it at 0.19
+632M_0_03,Two masked people embracing in burned-out neighborhood,people;damage,scene_context,no,632M picks up the destroyed background behind the emotional foreground while smaller models stay at 0.24-0.39
+632M_0_04,Fire glow on hilltop under large smoke plume,fire,borderline_confidence,no,Distant fire with no structures and 632M is only at 0.569
+632M_0_05,Embers and burning brush seen from moving vehicle,fire;vehicle;low_quality,scene_context,no,632M reads the blurry ember-filled frame as an active hazard while others score it below 0.2
+632M_0_06,Silhouetted firefighter among trees near ground fire,people;fire,scene_context,no,632M is very confident (0.992) and 307M was close at 0.473
+632M_0_07,House fully engulfed with exposed burning frame,fire;damage;vehicle,scene_context,no,Clear structure damage that smaller models miss possibly because the red saturation hides the house outline
+632M_0_08,Bernese mountain dog on pavement with smoky debris behind,animal,ambiguous_case,no,Smaller models key on smoke and debris while 632M weights the pet subject and calls it not_informative
+632M_0_09,Breitbart article screenshot about suspected arsonist with fire photo,screenshot;text_overlay;fire;people,label_noise,yes,Political news headline labeled informative and 632M likely keys on the fire photo rather than the content
+632M_0_10,Aerial night view of large spreading fire,aerial;fire,scene_context,no,Fire extent from aircraft that smaller models miss possibly because of the dark frame and window edge
+632M_0_11,Crowd taking cover behind barrier at night event,crowd;people,label_noise,yes,No fire visible and the scene looks mismatched with this wildfire event while 307M scores it 0.0
+632M_0_12,Blurry night footage of large burning mass,fire;low_quality,scene_context,no,Both smaller models sit near 0.44-0.45 so 632M resolves a low-quality but clearly active fire
+632M_0_13,KCRA news graphic for Sacramento wildfire donation drive,text_overlay;logo_ad;fire,borderline_confidence,no,Informativeness lives entirely in the text and 632M barely passes at 0.509
+632M_0_14,Same dog image as 632M_0_08,animal,ambiguous_case,no,Exact duplicate of 632M_0_08 with identical image_id and probabilities
+632M_0_15,Desert and satellite smoke infographic with speculative text,infographic_map;text_overlay;aerial,text_dependent,no,Satellite smoke panels pull smaller models toward informative but the overall content is a speculative text graphic
+632M_0_16,Hillside fire lines and smoke above residential rooftops,fire;damage,scene_context,no,632M connects fire with nearby homes while others score it below 0.14
+632M_0_17,California Wildfires news title graphic over flames,text_overlay;fire;logo_ad,label_noise,yes,Stock title card with no situational content labeled informative
+632M_0_18,Silhouetted firefighter spraying hose with flames behind,people;fire,scene_context,no,Active firefighting scene that both smaller models score near 0.1
+632M_0_19,Same masked embrace image as 632M_0_03,people;damage,scene_context,no,Exact duplicate of 632M_0_03 with identical image_id and probabilities
+632M_0_20,NYT link card on incarcerated women firefighters,screenshot;text_overlay;people,ambiguous_case,no,Feature story with firefighting crew where the label could go either way and 632M sits at 0.614
+632M_0_21,Night hillside wildfire near lit buildings,fire,scene_context,no,Fire near structures that 632M scores 0.941 while 307M drops to 0.118
+632M_0_22,Pickup truck completely engulfed in flames,fire;vehicle;damage,scene_context,no,Vehicle loss is clear yet smaller models miss it possibly because the frame is filled with flame
+632M_0_23,Same burning house image as 632M_0_07,fire;damage;vehicle,scene_context,no,Exact duplicate of 632M_0_07 with identical image_id and probabilities
+632M_0_24,Blog promo with Golden Gate poster and wildfire title,logo_ad;text_overlay;other,text_dependent,no,Promotional graphic where the word Wildfires likely pulls smaller models toward informative
+632M_0_25,California Wildfires news title graphic with YouTube credit,text_overlay;fire;logo_ad,label_noise,yes,Near-duplicate of 632M_0_17 under a different image_id and also lacks situational content
+632M_0_26,Same firefighter silhouette image as 632M_0_06,people;fire,scene_context,no,Exact duplicate of 632M_0_06 with identical image_id and probabilities
+632M_0_27,Dense flames embers and smoke with no structures,fire;aerial,scene_context,no,Intense fire with no location cues that 307M scores at 0.026
+632M_0_28,Same night hillside fire image as 632M_0_21,fire,scene_context,no,Exact duplicate of 632M_0_21 with identical image_id and probabilities
+632M_0_29,Same campfire close-up as 632M_0_01,fire;close_up,label_noise,yes,Exact duplicate of 632M_0_01 with identical image_id and probabilities

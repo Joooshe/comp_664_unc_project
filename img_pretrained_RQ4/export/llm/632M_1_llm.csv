@@ -1,0 +1,31 @@
+short_id,depicted,visual_tags,likely_reason,label_questionable,note
+632M_1_00,Huge night fire behind pines with silhouetted firefighters,fire;people,scene_context,no,Clear active wildfire scene yet both smaller models leaned not_informative
+632M_1_01,Firefighter crew hiking up dry grassy hillside,people,scene_context,no,No flames visible so informativeness depends on reading the crew deployment context
+632M_1_02,Cubs player portrait beside burned-out neighborhood,collage;people;damage,scene_context,no,Unrelated portrait panel may have distracted smaller models from the damage panel
+632M_1_03,Pickup truck burning in front of burning house,fire;vehicle;damage,borderline_confidence,no,Strong damage evidence but 632M was only at 0.539
+632M_1_04,Satellite view of smoke plume off California coast,aerial,label_noise,yes,Regional smoke extent seems useful so the not_informative label is debatable
+632M_1_05,Intense close aerial footage of flames and embers,fire;aerial,scene_context,no,Frame is almost all fire with no structures or people
+632M_1_06,Firefighter silhouette with hose against flames,fire;people,scene_context,no,Same image_id as 632M_1_16 so predictions are identical
+632M_1_07,Two-story house fully engulfed with vehicle in driveway,fire;damage;vehicle,scene_context,no,Obvious home loss yet smaller models stayed below 0.41
+632M_1_08,Firefighters at night beside line of flames,fire;people,scene_context,no,Generic active firefighting with no location cues
+632M_1_09,Blog promo graphic with retro Golden Gate poster,text_overlay;logo_ad,text_dependent,no,Mentions wildfires in text but is a podcast and blog promo
+632M_1_10,Masked couple hugging in front of rubble,people;damage,scene_context,no,Emotional human scene where the damage is only in the blurred background
+632M_1_11,Red donation thank-you graphic for California Fire Foundation,text_overlay;other,label_noise,yes,Pure text acknowledgment labeled informative and 632M at 0.957 agrees with a doubtful label
+632M_1_12,Desert photo plus smoke satellite panels with emissions claim,text_overlay;aerial;collage,text_dependent,no,Satellite panels look informative but the text frames an unsupported claim
+632M_1_13,Firefighter with hose near forest flames,fire;people,scene_context,no,Generic firefighting scene with no damage or location
+632M_1_14,Night forest fire spreading across forest floor,fire,scene_context,no,Fire-only scene with no people or structures
+632M_1_15,Two-story house engulfed in flames at night,fire;damage,scene_context,no,Visually identical to 632M_1_18 but has a different image_id
+632M_1_16,Firefighter silhouette with hose against flames,fire;people,scene_context,no,Marked is_repeat and shares image_id with 632M_1_06
+632M_1_17,Blurry video still of fire and blowing embers,fire;low_quality,scene_context,no,Low quality frame where the large model still picked up the fire context
+632M_1_18,Two-story house engulfed in flames at night,fire;damage,scene_context,no,Near duplicate of 632M_1_15 with similar model outputs
+632M_1_19,Close-up of burning roof with heavy smoke,fire;damage;close_up,ambiguous_case,no,Structure fire with no wildfire context and 632M only at 0.634
+632M_1_20,Windshield view of embers with clickbait video text,fire;text_overlay;vehicle,ambiguous_case,yes,Shows real fire but reads as clickbait so the informative label is debatable
+632M_1_21,Breitbart screenshot about Bannon speech with signup pop-up,screenshot;text_overlay;logo_ad,text_dependent,no,On fire is figurative so recognizing it as off-topic requires reading the text
+632M_1_22,Aerial night view of large spreading fire,fire;aerial,scene_context,no,Shows fire extent though location is unidentifiable
+632M_1_23,NYT link preview about incarcerated firefighting crews,screenshot;text_overlay;people,ambiguous_case,yes,Feature story preview labeled informative and 632M was only at 0.614
+632M_1_24,Phone screenshot of 2017 statewide fire map,screenshot;infographic_map,label_noise,yes,A map of active fire locations seems informative despite the not_informative label
+632M_1_25,People silhouetted on hill watching smoke plume over city,people;fire,scene_context,no,Fire near a populated area conveyed by scene composition
+632M_1_26,Tiny low-res coastline map with gray markers,infographic_map;low_quality,unclear,no,Too low-res to read and 632M was extremely confident at 0.002
+632M_1_27,Firefighter silhouette before burning hillside with AP watermark,fire;people,scene_context,no,Generic wire-photo style firefighting scene
+632M_1_28,Firefighter in turnout gear spraying hose at flames,fire;people,scene_context,no,Stock-photo look but clearly fire response
+632M_1_29,Daytime forest fire among conifers with smoke,fire,scene_context,no,Fire-only scene with no people or structures
